@@ -1,4 +1,4 @@
-# Grade Analyzer - My First Project
+# Grade Analyzer - My First Project In Python
 # This program reads grades from a CSV file and calculates statistics
 
 import csv
