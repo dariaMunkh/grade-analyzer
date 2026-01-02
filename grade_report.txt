@@ -1,0 +1,6 @@
+=== GRADE ANALYSIS REPORT ===
+
+Average Grade: 85.86
+
+Highest Grade: Diana - 95
+Lowest Grade: Frank - 73
